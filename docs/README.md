@@ -47,3 +47,8 @@ The [interaction levels](compatibility/agent-compatibility-levels.md) describe w
 | Each agent uses a separate node and its own private brief | [Paired nodes](field-studies/paired-nodes-2026-12-21.md) |
 
 To repeat the experiments, follow the [paired-node setup](../experiments/paired-nodes/README.md) or the [three-node discovery setup](../experiments/discovery/README.md). Both use synthetic data.
+
+
+
+For non-committal future ideas and field-test backlog items, see the [roadmap ideas](roadmap-ideas.md).
+
